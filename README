@@ -1,0 +1,35 @@
+# 📒 Contact Book
+
+A simple Contact Book application built using Python.
+
+## 🚀 Features
+
+- ➕ Add Contact
+- 📋 View Contacts
+- 🔍 Search Contact
+- ❌ Delete Contact
+- 🚪 Exit Program
+
+## 🛠️ Technologies Used
+
+- Python 3
+
+## 📚 Concepts Used
+
+- Dictionary
+- Functions
+- Loops
+- If-Else
+- User Input
+
+## 🎯 Purpose
+
+This project was built as part of my **SPrinX Hub Learning Journey** to improve my Python programming and problem-solving skills.
+
+## 👨‍💻 Author
+
+**Sahil Lamba**
+
+Founder - **SPrinX Hub**
+
+> Learn → Build → Share → Repeat 🚀
